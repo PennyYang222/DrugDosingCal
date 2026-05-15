@@ -1,7 +1,11 @@
 # DrugDosingCal
 Tkinter desktop app for lab animal drug/solution preparation and dosing calculations (Python) | 实验动物配药与给药体积计算小工具（Python / Tkinter），可配合 PyInstaller 打包为 Windows 可执行文件。
 
-# Drug Dosing Calculator 使用手册
+来源说明：本人根据自身实验需求，使用vibe coding得到，希望对你有用~（除本行外，所有内容均由AI生成）
+
+<img width="832" height="1275" alt="image" src="https://github.com/user-attachments/assets/6a9ca7d3-984a-4f39-958c-ad630c6dec8f" />
+
+# 使用手册
 
 **软件名称：** Drug preparation  
 **版本：** v20260514-Penny  
@@ -255,4 +259,3 @@ Excel 文件包含一个 **Report** 工作表，字体为 Arial 11。
 
 ---
 
-*Drug preparation · v20260514-Penny*
